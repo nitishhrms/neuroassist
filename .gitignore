@@ -1,0 +1,32 @@
+# Environment & secrets
+.env
+*.env
+
+# Python virtual environments
+.venv/
+.venv-dbt/
+.venv-gradio/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Uploads (user files, not code)
+backend/uploads/
+
+# Large test files
+test-audio/
+test-videos/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# OS
+.DS_Store
+Thumbs.db
